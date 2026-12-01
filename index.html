@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night" data-booting>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A purple-and-silver digital clock with day/night themes, a starfield and a 12/24-hour switch.">
+    <meta name="color-scheme" content="dark light">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="sky" aria-hidden="true">
+        <div class="stars" id="stars"></div>
+        <div class="orb"></div>
+    </div>
+
+    <main class="hero">
+        <div class="container">
+            <div class="clock">
+                <div class="time" role="timer" aria-label="Current time">
+                    <span class="unit"><span id="hrs">00</span><small>Hours</small></span>
+                    <span class="colon" aria-hidden="true">:</span>
+                    <span class="unit"><span id="min">00</span><small>Mins</small></span>
+                    <span class="colon" aria-hidden="true">:</span>
+                    <span class="unit"><span id="sec">00</span><small>Secs</small></span>
+                    <span class="meridiem" id="meridiem" hidden></span>
+                </div>
+            </div>
+        </div>
+
+        <p class="date" id="date"></p>
+
+        <div class="controls">
+            <button type="button" class="toggle" id="format-toggle">Switch to 12-hour</button>
+            <button type="button" class="toggle" id="theme-toggle">Theme: Auto</button>
+        </div>
+    </main>
+
+    <script src="index.js" defer></script>
+</body>
+
+</html>
